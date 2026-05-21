@@ -1,0 +1,24 @@
+{
+  "name": "biblioteca-digital",
+  "version": "1.0.0",
+  "description": "Backend ORM para una biblioteca digital con Sequelize y SQLite",
+  "main": "src/index.js",
+  "scripts": {
+    "migrate": "npx sequelize-cli db:migrate --env development",
+    "migrate:undo": "npx sequelize-cli db:migrate:undo:all --env development",
+    "seed": "npx sequelize-cli db:seed:all --env development",
+    "seed:undo": "npx sequelize-cli db:seed:undo:all --env development",
+    "reset": "npm run migrate:undo && npm run migrate && npm run seed",
+    "start": "node src/index.js"
+  },
+  "keywords": ["biblioteca", "sequelize", "orm", "sqlite"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "sequelize": "^6.34.0",
+    "sqlite3": "^5.1.6"
+  },
+  "devDependencies": {
+    "sequelize-cli": "^6.6.0"
+  }
+}
